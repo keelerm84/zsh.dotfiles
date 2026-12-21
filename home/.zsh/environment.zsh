@@ -1,4 +1,3 @@
-command -v xset > /dev/null && [ -n "$DISPLAY" ] && xset r rate 500 25
 command -v nvim > /dev/null && export EDITOR=nvim || export EDITOR=vim
 command -v nvim > /dev/null && export MANPAGER="$EDITOR +Man!" || export MANPAGER="vim -c MANPAGER -"
 
