@@ -12,9 +12,11 @@ export BAT_THEME="Solarized (dark)"
 export TERM=${TERM:-xterm-256color}
 export LANG=en_US.UTF-8
 
+# gruvbox-material soft, to match kitty. bg+ marks the selected line.
 export FZF_DEFAULT_OPTS='
-    --color fg:223,bg:-1,hl:65,fg+:142,bg+:-1,hl+:108
-    --color info:108,prompt:109,spinner:108,pointer:168,marker:168
+    --color fg:#a89984,bg:-1,hl:#d8a657,fg+:#d4be98,bg+:#45403d,hl+:#e78a4e
+    --color info:#928374,prompt:#a9b665,spinner:#d3869b,pointer:#e78a4e,marker:#a9b665
+    --color header:#7daea3,border:#5a524c,separator:#5a524c,gutter:-1
 '
 export FZF_CTRL_R_OPTS="--inline-info --exact"
 
